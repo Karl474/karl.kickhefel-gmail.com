@@ -1,0 +1,6 @@
+PianoFlow – Sustain-Pedal Song-Fix v9
+- Sichtbarer Sustain-Schalter direkt im Song-/Üben-Bereich.
+- Pedal hält Noten beim Loslassen und gibt sie beim Lösen frei.
+- Leertaste gedrückt halten im Songbereich.
+- MIDI Sustain CC64 steuert jetzt auch die tatsächliche Audio-Haltefunktion.
+- Pedalstatus wird zwischen Song- und Freiklavier-Ansicht synchronisiert und beim Zurücksetzen gelöst.
